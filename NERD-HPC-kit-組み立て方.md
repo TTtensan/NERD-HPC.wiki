@@ -36,7 +36,8 @@ https://aki.prioris.jp/list/ebf4f05c-c4b8-497c-8629-a2fdeefbd3c4/
 
 # 組み立て準備
 以下からBOMと実装図をダウンロードしてください。  
-どの部品をどこに置けば良いかが分かります。
+どの部品をどこに置けば良いか確認できます。  
+https://github.com/TTtensan/NERD-HPC/tree/main/hardware/plots
 
 # 組み立て
 ※以下の順番で組み立てることをおすすめします。  
