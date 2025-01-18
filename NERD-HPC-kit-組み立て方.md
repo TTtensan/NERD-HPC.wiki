@@ -34,6 +34,10 @@
 【注意！ボタンの個数は合計67個になるように各色お好みで調整してください。】  
 https://aki.prioris.jp/list/ebf4f05c-c4b8-497c-8629-a2fdeefbd3c4/
 
+# 組み立て準備
+以下からBOMと実装図をダウンロードしてください。  
+どの部品をどこに置けば良いかが分かります。
+
 # 組み立て
 ※以下の順番で組み立てることをおすすめします。  
 ボタンの取り付け→電池ボックスの取り付け、IOエキスパンダー下の部品→IOエキスパンダーは逆順で取り付けることが出来ませんので注意してください。
@@ -76,4 +80,4 @@ https://aki.prioris.jp/list/ebf4f05c-c4b8-497c-8629-a2fdeefbd3c4/
 * こちらのReleaseから最新バージョンのNERD_HPC_v?.?.?.uf2をクリックしてダウンロードする  
 https://github.com/TTtensan/NERD-HPC/releases
 * パソコンとNERD HPCをUSB Type-Cケーブルで接続し、PowerをONにするとRPI-RP2と認識されるので、先程ダウンロードした.uf2ファイルをドラッグアンドドロップすると書き込める  
-※初回の書き込み以降はType-Cケーブルで接続し、PowerをONにした後に、BOOTボタンを押した状態でRESETを押すとRPI-RP2と認識される。
+※初回の書き込み以降はType-Cケーブルで接続し、PowerをONにした後に、BOOTボタンを押した状態でRESETを押して離すとRPI-RP2と認識される。
