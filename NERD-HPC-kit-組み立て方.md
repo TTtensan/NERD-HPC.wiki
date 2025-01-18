@@ -77,7 +77,7 @@ https://aki.prioris.jp/list/ebf4f05c-c4b8-497c-8629-a2fdeefbd3c4/
 * 裏基板をM3x7mmネジで固定する
 
 4. ファームウェアの書き込み
-* こちらのReleaseから最新バージョンのNERD_HPC_v?.?.?.uf2をクリックしてダウンロードする  
+* こちらから最新バージョンのNERD_HPC_v?.?.?.uf2をクリックしてダウンロードする  
 https://github.com/TTtensan/NERD-HPC/releases
 * パソコンとNERD HPCをUSB Type-Cケーブルで接続し、PowerをONにするとRPI-RP2と認識されるので、先程ダウンロードした.uf2ファイルをドラッグアンドドロップすると書き込める  
 ※初回の書き込み以降はType-Cケーブルで接続し、PowerをONにした後に、BOOTボタンを押した状態でRESETを押して離すとRPI-RP2と認識される。
