@@ -77,6 +77,7 @@ https://github.com/TTtensan/NERD-HPC/tree/main/hardware/plots
 
 3. スペーサー組み立て
 * 表基板を乗せ、4mmスペーサーを間に入れ、M3x12mmネジと14mmスペーサーで固定する。
+![画像](images/IMG_0767.png)
 * 裏基板をM3x7mmネジで固定する
 
 4. ファームウェアの書き込み
